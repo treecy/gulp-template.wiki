@@ -56,20 +56,31 @@ input[type='text']{}
 ================================*/
 .ui-button{
     /*size*/
-    .-small{}
-    .-middle{}
-    .-big{}
+    &.-small{}
+    &.-middle{}
+    &.-big{}
     /*color theme*/
-    .-control{}
-    .-primary{}
+    &.-control{}
+    &.-primary{}
 }
 
 /*================================
-          ui-form-element
+          ui-dialog
 ================================*/
-.ui-form{
-    .ui-checkbox{}
+.ui-dialog{
+    .ui-dialog-title{}
+    .ui-dialog-body{}
+    .ui-dialog-footer{}
+
+    /*color theme*/
+    &.-error{}
+    &.-remind{}
 }
+
+/*================================
+          datepicker reset
+================================*/
+.ui-datepicker{}
 ```
 
 
